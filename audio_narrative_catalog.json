@@ -1903,6 +1903,26 @@
                 }
               ],
               "filename": "44908d33-4efa-e78c-2461-4ba66ef1b2e5"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_01_batch_story/2/33299bb2-f7fa-df67-e2f7-66cd03712d0b.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_01_batch_story/variation_02/33299bb2-f7fa-df67-e2f7-66cd03712d0b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_01_batch_story/variation_02/33299bb2-f7fa-df67-e2f7-66cd03712d0b.flac"
+                }
+              ],
+              "filename": "33299bb2-f7fa-df67-e2f7-66cd03712d0b"
             }
           ]
         },
@@ -1971,6 +1991,26 @@
                 }
               ],
               "filename": "fbb07b09-6b07-1a7a-5595-10389dec3e0f"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_02_the_iron_remembers_the_first_train/2/04acda2c-a402-116b-b219-04c87fae2343.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_02_the_iron_remembers_the_first_train/variation_02/04acda2c-a402-116b-b219-04c87fae2343.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_02_the_iron_remembers_the_first_train/variation_02/04acda2c-a402-116b-b219-04c87fae2343.flac"
+                }
+              ],
+              "filename": "04acda2c-a402-116b-b219-04c87fae2343"
             }
           ]
         },
@@ -2039,6 +2079,26 @@
                 }
               ],
               "filename": "ae26caca-5829-e290-4428-43b7ed5adc02"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_03_wood_iron_and_the_winter_forest/2/d4da4803-5875-76b5-8dfe-e82b6fc4a8e5.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_03_wood_iron_and_the_winter_forest/variation_02/d4da4803-5875-76b5-8dfe-e82b6fc4a8e5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_03_wood_iron_and_the_winter_forest/variation_02/d4da4803-5875-76b5-8dfe-e82b6fc4a8e5.flac"
+                }
+              ],
+              "filename": "d4da4803-5875-76b5-8dfe-e82b6fc4a8e5"
             }
           ]
         },
@@ -2107,6 +2167,26 @@
                 }
               ],
               "filename": "0b6fa508-c020-35d0-7d8d-ab94c9a951fc"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_04_the_ghost_nightjet_begins_its_journey/2/cfa9259a-7a99-8259-2234-560c86d4b7f6.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_04_the_ghost_nightjet_begins_its_journey/variation_02/cfa9259a-7a99-8259-2234-560c86d4b7f6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_04_the_ghost_nightjet_begins_its_journey/variation_02/cfa9259a-7a99-8259-2234-560c86d4b7f6.flac"
+                }
+              ],
+              "filename": "cfa9259a-7a99-8259-2234-560c86d4b7f6"
             }
           ]
         },
@@ -2175,6 +2255,26 @@
                 }
               ],
               "filename": "bedb67a1-238e-620b-9651-7b228d5cdaae"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_05_upload_download_messages_between_centuries/2/86360e24-1fdf-ec02-5df8-2c11b32f11dd.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_05_upload_download_messages_between_centuries/variation_02/86360e24-1fdf-ec02-5df8-2c11b32f11dd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_05_upload_download_messages_between_centuries/variation_02/86360e24-1fdf-ec02-5df8-2c11b32f11dd.flac"
+                }
+              ],
+              "filename": "86360e24-1fdf-ec02-5df8-2c11b32f11dd"
             }
           ]
         },
@@ -2243,6 +2343,26 @@
                 }
               ],
               "filename": "71cc1584-082b-099f-3799-5b762e110bcc"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_06_the_journey_that_partly_failed/2/479d86ed-6ffa-5987-aff1-fc32b6bfca91.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_06_the_journey_that_partly_failed/variation_02/479d86ed-6ffa-5987-aff1-fc32b6bfca91.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_06_the_journey_that_partly_failed/variation_02/479d86ed-6ffa-5987-aff1-fc32b6bfca91.flac"
+                }
+              ],
+              "filename": "479d86ed-6ffa-5987-aff1-fc32b6bfca91"
             }
           ]
         },
@@ -2311,6 +2431,26 @@
                 }
               ],
               "filename": "cc46ada4-9a00-2257-eb22-ce729d804c8c"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_07_the_world_still_functions_between_yesterday_and_today/2/21b82629-b24d-f3cf-5b47-db81481e9a75.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_07_the_world_still_functions_between_yesterday_and_today/variation_02/21b82629-b24d-f3cf-5b47-db81481e9a75.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_07_the_world_still_functions_between_yesterday_and_today/variation_02/21b82629-b24d-f3cf-5b47-db81481e9a75.flac"
+                }
+              ],
+              "filename": "21b82629-b24d-f3cf-5b47-db81481e9a75"
             }
           ]
         },
@@ -2379,6 +2519,26 @@
                 }
               ],
               "filename": "0efeb272-9aa6-c058-9814-fb8fde2ecdc6"
+            },
+            {
+              "id": "studio_batch_1299ea2ea4b74ea9/track_08_the_rails_remain_after_the_train/2/0075cc2e-ca43-3eef-0ae6-aedced1cee51.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796375407.0998008,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_08_the_rails_remain_after_the_train/variation_02/0075cc2e-ca43-3eef-0ae6-aedced1cee51.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_1299ea2ea4b74ea9/track_08_the_rails_remain_after_the_train/variation_02/0075cc2e-ca43-3eef-0ae6-aedced1cee51.flac"
+                }
+              ],
+              "filename": "0075cc2e-ca43-3eef-0ae6-aedced1cee51"
             }
           ]
         }
