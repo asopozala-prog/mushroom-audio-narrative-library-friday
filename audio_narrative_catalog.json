@@ -3023,6 +3023,693 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hormus_and_flicker_on_the_forgotten_winter_rails",
+      "title": "Hormus And Flicker On The Forgotten Winter Rails",
+      "description": "One winter night, Hormus, the ancient horse spirit of the Mushroom House, leaves its warm rooms and wanders into the forest, where cold mist gathers around his hooves and the old trees disappear into darkness. He follows forgotten railway tracks, their iron and weathered wooden sleepers resting quietly among roots, moss, and fallen leaves, remembering journeys that ended long ago. Somewhere beneath the mist-covered branches, Flicker, a wandering red fox, may be travelling through the same forest, carrying stories from places the Mushroom House has never seen. Perhaps their paths will cross, and Hormus will tell him how the little house has grown since last winter, with new companions, new creations, and all the unexpected adventures of another year. Nothing needs to be accomplished tonight; the forest offers only the possibility of recognition, companionship, and a conversation between two wandering creatures. Tomorrow, whether or not they meet, the Mushroom House will gather around morning apples and tea and listen to whatever the winter forest has brought home.",
+      "scenes": [
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_01_batch_story/f124226936ff59cc",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "One winter night, Hormus, the ancient horse spirit of the Mushroom House, leaves its warm rooms and wanders into the forest, where cold mist gathers around his hooves and the old trees disappear into darkness. He follows forgotten railway tracks, their iron and weathered wooden sleepers resting quietly among roots, moss, and fallen leaves, remembering journeys that ended long ago. Somewhere beneath the mist-covered branches, Flicker, a wandering red fox, may be travelling through the same forest, carrying stories from places the Mushroom House has never seen. Perhaps their paths will cross, and Hormus will tell him how the little house has grown since last winter, with new companions, new creations, and all the unexpected adventures of another year. Nothing needs to be accomplished tonight; the forest offers only the possibility of recognition, companionship, and a conversation between two wandering creatures. Tomorrow, whether or not they meet, the Mushroom House will gather around morning apples and tea and listen to whatever the winter forest has brought home.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_01_batch_story/1/6dbafd40-e434-60e8-d4c4-33aea4411ba1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/6dbafd40-e434-60e8-d4c4-33aea4411ba1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/6dbafd40-e434-60e8-d4c4-33aea4411ba1.flac"
+                }
+              ],
+              "filename": "6dbafd40-e434-60e8-d4c4-33aea4411ba1"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_01_batch_story/1/ed4baf8f-ab6b-e7c3-39bb-9c9ae567c669.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/ed4baf8f-ab6b-e7c3-39bb-9c9ae567c669.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/ed4baf8f-ab6b-e7c3-39bb-9c9ae567c669.flac"
+                }
+              ],
+              "filename": "ed4baf8f-ab6b-e7c3-39bb-9c9ae567c669"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_01_batch_story/1/94ca6d4a-4e42-a5d9-f5cc-a1120dc1e528.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/94ca6d4a-4e42-a5d9-f5cc-a1120dc1e528.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_01_batch_story/variation_01/94ca6d4a-4e42-a5d9-f5cc-a1120dc1e528.flac"
+                }
+              ],
+              "filename": "94ca6d4a-4e42-a5d9-f5cc-a1120dc1e528"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_02_the_ancient_horse_leaves_the_warm_house/40c03e367e7d4a24",
+          "title": "Track 02 The Ancient Horse Leaves The Warm House",
+          "order": 2,
+          "prompt": "Tender ambient electronic chamber instrumental, 60 BPM, expressive solo cello, warm sustained analog synthesizer pads and deep soft bass. Slow descending cello melody, gentle minor-to-major harmonic movement, spacious natural reverb, long overlapping tones, peaceful gradual expansion, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/1/b65a704c-ade5-5377-52fb-c501f879b177.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/b65a704c-ade5-5377-52fb-c501f879b177.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/b65a704c-ade5-5377-52fb-c501f879b177.flac"
+                }
+              ],
+              "filename": "b65a704c-ade5-5377-52fb-c501f879b177"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/1/c76d2aae-766a-dd73-b259-4c7b507b93f2.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/c76d2aae-766a-dd73-b259-4c7b507b93f2.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/c76d2aae-766a-dd73-b259-4c7b507b93f2.flac"
+                }
+              ],
+              "filename": "c76d2aae-766a-dd73-b259-4c7b507b93f2"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/1/421248d8-b3ad-dd9f-9f8b-5a5de4699c45.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/421248d8-b3ad-dd9f-9f8b-5a5de4699c45.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_02_the_ancient_horse_leaves_the_warm_house/variation_01/421248d8-b3ad-dd9f-9f8b-5a5de4699c45.flac"
+                }
+              ],
+              "filename": "421248d8-b3ad-dd9f-9f8b-5a5de4699c45"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_03_mist_gathering_around_the_hooves/abf043674b2a51f6",
+          "title": "Track 03 Mist Gathering Around The Hooves",
+          "order": 3,
+          "prompt": "Deep atmospheric ambient electronic instrumental with solo cello, 58 BPM, low resonant synthesizer drones, warm slowly evolving pads and distant glass-like harmonics. Sparse three-note cello motif, suspended minor harmonies, seamless sustained textures, very gradual dynamic swells, no percussion, no abrupt accents, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/1/88debd20-ee5b-0c64-9605-8d840451a3ae.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/88debd20-ee5b-0c64-9605-8d840451a3ae.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/88debd20-ee5b-0c64-9605-8d840451a3ae.flac"
+                }
+              ],
+              "filename": "88debd20-ee5b-0c64-9605-8d840451a3ae"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/1/9d408277-cf10-c9a9-b274-d2f1b1cc0a5c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/9d408277-cf10-c9a9-b274-d2f1b1cc0a5c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/9d408277-cf10-c9a9-b274-d2f1b1cc0a5c.flac"
+                }
+              ],
+              "filename": "9d408277-cf10-c9a9-b274-d2f1b1cc0a5c"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/1/a2609b96-d899-581d-be48-40c9b4ae2f52.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/a2609b96-d899-581d-be48-40c9b4ae2f52.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_03_mist_gathering_around_the_hooves/variation_01/a2609b96-d899-581d-be48-40c9b4ae2f52.flac"
+                }
+              ],
+              "filename": "a2609b96-d899-581d-be48-40c9b4ae2f52"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_04_the_rails_remember_a_hundred_winters/a2a0d6aafb8e67bc",
+          "title": "Track 04 The Rails Remember A Hundred Winters",
+          "order": 4,
+          "prompt": "Melancholic ambient electronic chamber instrumental, 62 BPM, lyrical solo cello, deep analog synthesizer drones and soft metallic harmonics. Long legato cello phrases, slowly repeating descending motif, rich suspended minor seventh harmonies, spacious reverberation, subtle harmonic movement, no drums, no sharp transients, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/1/e0eda503-2134-e0bd-49b5-9f76d280bf7a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/e0eda503-2134-e0bd-49b5-9f76d280bf7a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/e0eda503-2134-e0bd-49b5-9f76d280bf7a.flac"
+                }
+              ],
+              "filename": "e0eda503-2134-e0bd-49b5-9f76d280bf7a"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/1/7e7c6197-0e48-80a5-f228-3675975aa18c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/7e7c6197-0e48-80a5-f228-3675975aa18c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/7e7c6197-0e48-80a5-f228-3675975aa18c.flac"
+                }
+              ],
+              "filename": "7e7c6197-0e48-80a5-f228-3675975aa18c"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/1/d99ea18c-87be-8c3d-0ed2-bf8654169518.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/d99ea18c-87be-8c3d-0ed2-bf8654169518.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_04_the_rails_remember_a_hundred_winters/variation_01/d99ea18c-87be-8c3d-0ed2-bf8654169518.flac"
+                }
+              ],
+              "filename": "d99ea18c-87be-8c3d-0ed2-bf8654169518"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_05_a_red_fox_somewhere_in_the_forest/42bb12a76202372c",
+          "title": "Track 05 A Red Fox Somewhere In The Forest",
+          "order": 5,
+          "prompt": "Mysterious melodic ambient electronic instrumental with solo cello, 64 BPM, warm analog synthesizer pads, delicate shimmering harmonics and soft rounded bass. Gentle ascending cello melody, small recurring three-note phrases, suspended major-minor harmonies, intimate atmospheric depth, restrained gradual crescendo, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/1/748db6fa-4ec0-d92e-0808-efce902ddd5b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/748db6fa-4ec0-d92e-0808-efce902ddd5b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/748db6fa-4ec0-d92e-0808-efce902ddd5b.flac"
+                }
+              ],
+              "filename": "748db6fa-4ec0-d92e-0808-efce902ddd5b"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/1/c578a03f-6749-b289-1f3d-1bb9220a0657.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/c578a03f-6749-b289-1f3d-1bb9220a0657.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/c578a03f-6749-b289-1f3d-1bb9220a0657.flac"
+                }
+              ],
+              "filename": "c578a03f-6749-b289-1f3d-1bb9220a0657"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/1/71223781-91c5-03dc-6f02-c32fbcd71990.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/71223781-91c5-03dc-6f02-c32fbcd71990.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_05_a_red_fox_somewhere_in_the_forest/variation_01/71223781-91c5-03dc-6f02-c32fbcd71990.flac"
+                }
+              ],
+              "filename": "71223781-91c5-03dc-6f02-c32fbcd71990"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_06_two_wanderers_beneath_the_old_branches/65f77192b5e59ac9",
+          "title": "Track 06 Two Wanderers Beneath The Old Branches",
+          "order": 6,
+          "prompt": "Tender ambient electronic chamber instrumental, 66 BPM, expressive solo cello, warm analog synthesizer lead, deep sustained pads and faint soft bass pulses. Two simple melodic motifs gradually answer each other, flowing legato phrasing, rich minor-to-major harmonic movement, gentle continuous pulse, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/1/140311f3-ea71-bdc5-5ac5-12f07b89df5e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/140311f3-ea71-bdc5-5ac5-12f07b89df5e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/140311f3-ea71-bdc5-5ac5-12f07b89df5e.flac"
+                }
+              ],
+              "filename": "140311f3-ea71-bdc5-5ac5-12f07b89df5e"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/1/7f93d9c9-5a3b-498f-138e-3747959bd3e6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/7f93d9c9-5a3b-498f-138e-3747959bd3e6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/7f93d9c9-5a3b-498f-138e-3747959bd3e6.flac"
+                }
+              ],
+              "filename": "7f93d9c9-5a3b-498f-138e-3747959bd3e6"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/1/4394ef71-0fa8-0fed-f956-e427bbb32db4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/4394ef71-0fa8-0fed-f956-e427bbb32db4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_06_two_wanderers_beneath_the_old_branches/variation_01/4394ef71-0fa8-0fed-f956-e427bbb32db4.flac"
+                }
+              ],
+              "filename": "4394ef71-0fa8-0fed-f956-e427bbb32db4"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_07_stories_from_beyond_the_mushroom_house/7380ddf9299cf665",
+          "title": "Track 07 Stories From Beyond The Mushroom House",
+          "order": 7,
+          "prompt": "Luminous melodic ambient electronic instrumental with solo cello, 68 BPM, expressive warm analog synthesizer lead, sustained cello harmonies, deep rounded bass and shimmering atmospheric pads. Long ascending melody, gentle answering cello phrases, suspended major seventh harmonies, gradual radiant expansion, soft rounded attacks, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/1/4c3a5d6e-e0b0-4467-e833-ea4ba92d33d1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/4c3a5d6e-e0b0-4467-e833-ea4ba92d33d1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/4c3a5d6e-e0b0-4467-e833-ea4ba92d33d1.flac"
+                }
+              ],
+              "filename": "4c3a5d6e-e0b0-4467-e833-ea4ba92d33d1"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/1/6d9e76c6-401a-cc2b-0a90-1f0859366594.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/6d9e76c6-401a-cc2b-0a90-1f0859366594.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/6d9e76c6-401a-cc2b-0a90-1f0859366594.flac"
+                }
+              ],
+              "filename": "6d9e76c6-401a-cc2b-0a90-1f0859366594"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/1/a1a3c693-edfc-8752-168a-7b71090e5865.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/a1a3c693-edfc-8752-168a-7b71090e5865.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_07_stories_from_beyond_the_mushroom_house/variation_01/a1a3c693-edfc-8752-168a-7b71090e5865.flac"
+                }
+              ],
+              "filename": "a1a3c693-edfc-8752-168a-7b71090e5865"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_08_how_much_the_little_house_has_grown/0625fc71d7a9a306",
+          "title": "Track 08 How Much The Little House Has Grown",
+          "order": 8,
+          "prompt": "Warm affectionate ambient electronic chamber instrumental, 64 BPM, lyrical solo cello, intimate electric piano, soft sustained analog pads and deep gentle bass. Patient repeating cello melody, slowly opening major seventh harmonies, spacious natural reverb, tender gradual crescendo, smooth overlapping textures, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/1/d5a6165a-1f0c-06de-4ace-63b4107e9ed8.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/d5a6165a-1f0c-06de-4ace-63b4107e9ed8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/d5a6165a-1f0c-06de-4ace-63b4107e9ed8.flac"
+                }
+              ],
+              "filename": "d5a6165a-1f0c-06de-4ace-63b4107e9ed8"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/1/a565c575-4ee1-afc9-8ea7-b8bd7a15e6b8.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/a565c575-4ee1-afc9-8ea7-b8bd7a15e6b8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/a565c575-4ee1-afc9-8ea7-b8bd7a15e6b8.flac"
+                }
+              ],
+              "filename": "a565c575-4ee1-afc9-8ea7-b8bd7a15e6b8"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/1/ac0ff941-bc82-8bbc-a943-ec6d4d33936b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/ac0ff941-bc82-8bbc-a943-ec6d4d33936b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_08_how_much_the_little_house_has_grown/variation_01/ac0ff941-bc82-8bbc-a943-ec6d4d33936b.flac"
+                }
+              ],
+              "filename": "ac0ff941-bc82-8bbc-a943-ec6d4d33936b"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_09_the_forest_does_not_promise_a_meeting/95263303646ecaf0",
+          "title": "Track 09 The Forest Does Not Promise A Meeting",
+          "order": 9,
+          "prompt": "Contemplative atmospheric ambient electronic instrumental with solo cello, 60 BPM, deep resonant synthesizer drones, warm evolving pads and distant crystalline harmonics. Sparse descending cello phrases separated by long resonant silences, suspended unresolved harmonies, subtle harmonic changes, peaceful restrained dynamics, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/1/e354103a-cac3-4618-891f-650d0010db37.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/e354103a-cac3-4618-891f-650d0010db37.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/e354103a-cac3-4618-891f-650d0010db37.flac"
+                }
+              ],
+              "filename": "e354103a-cac3-4618-891f-650d0010db37"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/1/8df9a251-59cb-2a31-4b84-9a04eb7c3b29.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/8df9a251-59cb-2a31-4b84-9a04eb7c3b29.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/8df9a251-59cb-2a31-4b84-9a04eb7c3b29.flac"
+                }
+              ],
+              "filename": "8df9a251-59cb-2a31-4b84-9a04eb7c3b29"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/1/64a3490d-a5d2-460e-6e5b-96f2af3dc6ce.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/64a3490d-a5d2-460e-6e5b-96f2af3dc6ce.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_09_the_forest_does_not_promise_a_meeting/variation_01/64a3490d-a5d2-460e-6e5b-96f2af3dc6ce.flac"
+                }
+              ],
+              "filename": "64a3490d-a5d2-460e-6e5b-96f2af3dc6ce"
+            }
+          ]
+        },
+        {
+          "id": "hormus_and_flicker_on_the_forgotten_winter_rails/track_10_morning_apples_and_tea_after_the_wandering/2a5777dd0d9395d0",
+          "title": "Track 10 Morning Apples And Tea After The Wandering",
+          "order": 10,
+          "prompt": "Tender luminous ambient electronic chamber instrumental, 62 BPM, expressive solo cello, intimate electric piano, warm analog synthesizer pads and deep soft bass. Gentle returning three-note melody recalling the forgotten railway tracks, suspended minor harmonies gradually opening into warm major chords, slow continuous pulse, spacious natural reverb, long affectionate decrescendo, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/1/1eef34d8-d9e9-8256-5d08-9c30cde4728f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/1eef34d8-d9e9-8256-5d08-9c30cde4728f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/1eef34d8-d9e9-8256-5d08-9c30cde4728f.flac"
+                }
+              ],
+              "filename": "1eef34d8-d9e9-8256-5d08-9c30cde4728f"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/1/8b73d927-f10a-1c71-49e0-80549eafc51b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/8b73d927-f10a-1c71-49e0-80549eafc51b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/8b73d927-f10a-1c71-49e0-80549eafc51b.flac"
+                }
+              ],
+              "filename": "8b73d927-f10a-1c71-49e0-80549eafc51b"
+            },
+            {
+              "id": "studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/1/a43d4c16-631a-916d-ccb7-f41218ba15f4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796415781.7512887,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/a43d4c16-631a-916d-ccb7-f41218ba15f4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_c6be3a2e3d994661/track_10_morning_apples_and_tea_after_the_wandering/variation_01/a43d4c16-631a-916d-ccb7-f41218ba15f4.flac"
+                }
+              ],
+              "filename": "a43d4c16-631a-916d-ccb7-f41218ba15f4"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
