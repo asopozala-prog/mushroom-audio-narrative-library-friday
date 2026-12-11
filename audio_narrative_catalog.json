@@ -4581,6 +4581,66 @@
                 }
               ],
               "filename": "50c87fcd-45a7-d14d-8303-ca5354657ca2"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_01_batch_story/2/ce234853-a10b-6ac6-8f53-74491670c77e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/ce234853-a10b-6ac6-8f53-74491670c77e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/ce234853-a10b-6ac6-8f53-74491670c77e.flac"
+                }
+              ],
+              "filename": "ce234853-a10b-6ac6-8f53-74491670c77e"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_01_batch_story/2/eb27ac29-1c89-7eae-0ac8-7247315aeb5d.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/eb27ac29-1c89-7eae-0ac8-7247315aeb5d.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/eb27ac29-1c89-7eae-0ac8-7247315aeb5d.flac"
+                }
+              ],
+              "filename": "eb27ac29-1c89-7eae-0ac8-7247315aeb5d"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_01_batch_story/2/54038806-437e-5069-2b04-dc584f951fbc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/54038806-437e-5069-2b04-dc584f951fbc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_01_batch_story/variation_02/54038806-437e-5069-2b04-dc584f951fbc.flac"
+                }
+              ],
+              "filename": "54038806-437e-5069-2b04-dc584f951fbc"
             }
           ]
         },
@@ -4649,6 +4709,66 @@
                 }
               ],
               "filename": "b81c20ec-80cd-a46f-178b-30424a297f1a"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/2/5b7e4829-8c3b-7d5a-4548-1d0355512574.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/5b7e4829-8c3b-7d5a-4548-1d0355512574.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/5b7e4829-8c3b-7d5a-4548-1d0355512574.flac"
+                }
+              ],
+              "filename": "5b7e4829-8c3b-7d5a-4548-1d0355512574"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/2/f7e3654b-3103-d6f4-3379-8e788cb4704e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/f7e3654b-3103-d6f4-3379-8e788cb4704e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/f7e3654b-3103-d6f4-3379-8e788cb4704e.flac"
+                }
+              ],
+              "filename": "f7e3654b-3103-d6f4-3379-8e788cb4704e"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/2/2cec0723-fe04-ab09-e688-aeaa4381e175.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/2cec0723-fe04-ab09-e688-aeaa4381e175.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_02_the_golden_pink_dawn_above_the_forest/variation_02/2cec0723-fe04-ab09-e688-aeaa4381e175.flac"
+                }
+              ],
+              "filename": "2cec0723-fe04-ab09-e688-aeaa4381e175"
             }
           ]
         },
@@ -4717,6 +4837,66 @@
                 }
               ],
               "filename": "2c191393-a7ee-0e9d-04ac-17a74be9aa78"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/2/a67ac784-c68c-dae8-a9a2-7ecaaac0b003.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/a67ac784-c68c-dae8-a9a2-7ecaaac0b003.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/a67ac784-c68c-dae8-a9a2-7ecaaac0b003.flac"
+                }
+              ],
+              "filename": "a67ac784-c68c-dae8-a9a2-7ecaaac0b003"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/2/81c0e4f1-ac4b-b43f-b58b-b0f7e600fdf5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/81c0e4f1-ac4b-b43f-b58b-b0f7e600fdf5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/81c0e4f1-ac4b-b43f-b58b-b0f7e600fdf5.flac"
+                }
+              ],
+              "filename": "81c0e4f1-ac4b-b43f-b58b-b0f7e600fdf5"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/2/327558ba-b797-4b88-1597-70694b8045b1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/327558ba-b797-4b88-1597-70694b8045b1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_03_the_empty_stage_receives_the_morning/variation_02/327558ba-b797-4b88-1597-70694b8045b1.flac"
+                }
+              ],
+              "filename": "327558ba-b797-4b88-1597-70694b8045b1"
             }
           ]
         },
@@ -4785,6 +4965,66 @@
                 }
               ],
               "filename": "fe38e5f9-d8a9-df50-1bd0-c5d93d412052"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/2/00d9f6bd-dafb-8334-163d-f67e2e6dd78c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/00d9f6bd-dafb-8334-163d-f67e2e6dd78c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/00d9f6bd-dafb-8334-163d-f67e2e6dd78c.flac"
+                }
+              ],
+              "filename": "00d9f6bd-dafb-8334-163d-f67e2e6dd78c"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/2/ba2e8d4a-cbce-8074-5d7b-31b48be58fc4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/ba2e8d4a-cbce-8074-5d7b-31b48be58fc4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/ba2e8d4a-cbce-8074-5d7b-31b48be58fc4.flac"
+                }
+              ],
+              "filename": "ba2e8d4a-cbce-8074-5d7b-31b48be58fc4"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/2/fd4bd996-0352-55ca-2aca-b7ef7bec3a6e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/fd4bd996-0352-55ca-2aca-b7ef7bec3a6e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_04_the_clouds_gather_over_the_old_roof/variation_02/fd4bd996-0352-55ca-2aca-b7ef7bec3a6e.flac"
+                }
+              ],
+              "filename": "fd4bd996-0352-55ca-2aca-b7ef7bec3a6e"
             }
           ]
         },
@@ -4853,6 +5093,66 @@
                 }
               ],
               "filename": "622ebf5b-a2f9-2f99-d160-7963eb61ce11"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/2/a918b688-5bfb-4e3d-a9c3-204295b65909.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/a918b688-5bfb-4e3d-a9c3-204295b65909.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/a918b688-5bfb-4e3d-a9c3-204295b65909.flac"
+                }
+              ],
+              "filename": "a918b688-5bfb-4e3d-a9c3-204295b65909"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/2/204d10d8-4299-a82d-c40e-8d9c56d9821c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/204d10d8-4299-a82d-c40e-8d9c56d9821c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/204d10d8-4299-a82d-c40e-8d9c56d9821c.flac"
+                }
+              ],
+              "filename": "204d10d8-4299-a82d-c40e-8d9c56d9821c"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/2/17d57df4-0742-c22a-615b-50ca6718fee7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/17d57df4-0742-c22a-615b-50ca6718fee7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_05_the_first_snow_touches_the_instruments/variation_02/17d57df4-0742-c22a-615b-50ca6718fee7.flac"
+                }
+              ],
+              "filename": "17d57df4-0742-c22a-615b-50ca6718fee7"
             }
           ]
         },
@@ -4921,6 +5221,66 @@
                 }
               ],
               "filename": "cc6e5515-4bab-ecb3-ff1f-2d50be165d82"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/2/18536d4d-5ba6-439f-eaf8-17c467e33bb0.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/18536d4d-5ba6-439f-eaf8-17c467e33bb0.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/18536d4d-5ba6-439f-eaf8-17c467e33bb0.flac"
+                }
+              ],
+              "filename": "18536d4d-5ba6-439f-eaf8-17c467e33bb0"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/2/3a1b0fbc-53f4-5557-a926-4bfbcaa2b0bd.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/3a1b0fbc-53f4-5557-a926-4bfbcaa2b0bd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/3a1b0fbc-53f4-5557-a926-4bfbcaa2b0bd.flac"
+                }
+              ],
+              "filename": "3a1b0fbc-53f4-5557-a926-4bfbcaa2b0bd"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/2/ae2b032b-988f-98e8-cd76-7eac6d43e293.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/ae2b032b-988f-98e8-cd76-7eac6d43e293.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_06_flicker_returns_to_the_forgotten_hall/variation_02/ae2b032b-988f-98e8-cd76-7eac6d43e293.flac"
+                }
+              ],
+              "filename": "ae2b032b-988f-98e8-cd76-7eac6d43e293"
             }
           ]
         },
@@ -4989,6 +5349,66 @@
                 }
               ],
               "filename": "9c8ab15f-4c23-5a01-bbcf-5c119255dd17"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/2/9581e3fa-42be-8628-d4a5-bfc68d4604b9.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/9581e3fa-42be-8628-d4a5-bfc68d4604b9.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/9581e3fa-42be-8628-d4a5-bfc68d4604b9.flac"
+                }
+              ],
+              "filename": "9581e3fa-42be-8628-d4a5-bfc68d4604b9"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/2/a8ea8597-de14-1868-8823-dceaccac39d4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/a8ea8597-de14-1868-8823-dceaccac39d4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/a8ea8597-de14-1868-8823-dceaccac39d4.flac"
+                }
+              ],
+              "filename": "a8ea8597-de14-1868-8823-dceaccac39d4"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/2/bb550a64-b86a-48d8-57b4-05d66d3f2e71.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/bb550a64-b86a-48d8-57b4-05d66d3f2e71.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_07_the_ravens_arrive_in_their_black_suits/variation_02/bb550a64-b86a-48d8-57b4-05d66d3f2e71.flac"
+                }
+              ],
+              "filename": "bb550a64-b86a-48d8-57b4-05d66d3f2e71"
             }
           ]
         },
@@ -5057,6 +5477,66 @@
                 }
               ],
               "filename": "1cd81c0c-8c4f-2a71-eec6-85a10a0b8865"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/2/37e14487-68c2-e75e-5d2f-18d9e2f42e51.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/37e14487-68c2-e75e-5d2f-18d9e2f42e51.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/37e14487-68c2-e75e-5d2f-18d9e2f42e51.flac"
+                }
+              ],
+              "filename": "37e14487-68c2-e75e-5d2f-18d9e2f42e51"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/2/97f3d4f5-5bce-28df-bba5-f908a58189c0.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/97f3d4f5-5bce-28df-bba5-f908a58189c0.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/97f3d4f5-5bce-28df-bba5-f908a58189c0.flac"
+                }
+              ],
+              "filename": "97f3d4f5-5bce-28df-bba5-f908a58189c0"
+            },
+            {
+              "id": "studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/2/158ce16a-83cb-2c42-345d-ec82a395cb00.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-c",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796986296.2811487,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/158ce16a-83cb-2c42-345d-ec82a395cb00.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-friday/main/studio_batch_7ee06bee2f484cb5/track_08_the_orchestra_plays_for_the_falling_snow/variation_02/158ce16a-83cb-2c42-345d-ec82a395cb00.flac"
+                }
+              ],
+              "filename": "158ce16a-83cb-2c42-345d-ec82a395cb00"
             }
           ]
         }
